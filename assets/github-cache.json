@@ -4,31 +4,31 @@
   "total_commits": "373+",
   "pull_requests": "2",
   "total_stars": "1",
-  "repositories": "18",
+  "repositories": "19",
   "languages": [
     {
       "name": "Kotlin",
-      "percent": 33.3,
+      "percent": 36.8,
       "color": "#ffffff"
     },
     {
       "name": "TypeScript",
-      "percent": 11.1,
+      "percent": 10.5,
       "color": "#d4d4d8"
     },
     {
       "name": "Python",
-      "percent": 11.1,
+      "percent": 10.5,
       "color": "#a1a1aa"
     },
     {
       "name": "C++",
-      "percent": 11.1,
+      "percent": 10.5,
       "color": "#71717a"
     },
     {
       "name": "PHP & Others",
-      "percent": 33.3,
+      "percent": 31.6,
       "color": "#52525b"
     }
   ]
