@@ -188,9 +188,9 @@ A curated selection of production applications, research systems, and community 
   </a>
   <br/>
   <p>
-    <b>Problems Solved:</b> 741/4138 (17.9%) &nbsp;&bull;&nbsp;
+    <b>Problems Solved:</b> 741/4142 (17.9%) &nbsp;&bull;&nbsp;
     <b>Acceptance:</b> 51.2% &nbsp;&bull;&nbsp;
-    <b>Ranking:</b> #88,463 &nbsp;&bull;&nbsp;
+    <b>Ranking:</b> #88,534 &nbsp;&bull;&nbsp;
     <b>Contest Rating:</b> 1,475
   </p>
 </div>
